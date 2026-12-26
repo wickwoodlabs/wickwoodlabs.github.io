@@ -8,7 +8,7 @@
  "atlasRows": 8,
  "atlasPerSheet": 96,
  "atlasSheets": 10,
- "count": 939,
+ "count": 937,
  "categories": [
   {
    "key": "kids",
@@ -19,7 +19,7 @@
   {
    "key": "fairy",
    "name": "Fairy tales and myths",
-   "count": 144,
+   "count": 142,
    "file": "cat/g/fairy.json"
   },
   {
