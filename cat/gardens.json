@@ -1,0 +1,74 @@
+{
+ "version": 1,
+ "atlasCell": [
+  170,
+  256
+ ],
+ "atlasCols": 12,
+ "atlasRows": 8,
+ "atlasPerSheet": 96,
+ "atlasSheets": 10,
+ "count": 939,
+ "categories": [
+  {
+   "key": "kids",
+   "name": "Kids and picture books",
+   "count": 70,
+   "file": "cat/g/kids.json"
+  },
+  {
+   "key": "fairy",
+   "name": "Fairy tales and myths",
+   "count": 144,
+   "file": "cat/g/fairy.json"
+  },
+  {
+   "key": "adv",
+   "name": "Adventure",
+   "count": 77,
+   "file": "cat/g/adv.json"
+  },
+  {
+   "key": "mys",
+   "name": "Mystery",
+   "count": 87,
+   "file": "cat/g/mys.json"
+  },
+  {
+   "key": "fan",
+   "name": "Fantasy and sci-fi",
+   "count": 93,
+   "file": "cat/g/fan.json"
+  },
+  {
+   "key": "ani",
+   "name": "Animals and nature",
+   "count": 87,
+   "file": "cat/g/ani.json"
+  },
+  {
+   "key": "poe",
+   "name": "Poems",
+   "count": 63,
+   "file": "cat/g/poe.json"
+  },
+  {
+   "key": "fun",
+   "name": "Funny stories",
+   "count": 77,
+   "file": "cat/g/fun.json"
+  },
+  {
+   "key": "short",
+   "name": "Short reads",
+   "count": 101,
+   "file": "cat/g/short.json"
+  },
+  {
+   "key": "cozy",
+   "name": "Cozy reads",
+   "count": 140,
+   "file": "cat/g/cozy.json"
+  }
+ ]
+}
